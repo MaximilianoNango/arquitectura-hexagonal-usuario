@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Rosa</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <!-- FORMULARIO DE LOGIN -->
+        <form class="form" id="loginForm">
+            <div class="logo">🌸</div>
+            <h2>Iniciar Sesión</h2>
+            
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Usuario" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Contraseña" required>
+            </div>
+            
+            <button type="submit">Entrar</button>
+            
+            <p class="switch-text">
+                ¿No tienes cuenta? 
+                <a href="#" id="showRegister" class="switch-link">Regístrate aquí</a>
+            </p>
+        </form>
+
+        <!-- FORMULARIO DE REGISTRO -->
+        <form class="form" id="registerForm" style="display: none;">
+            <div class="logo">✨</div>
+            <h2>Crear Cuenta</h2>
+            
+            <div class="input-group">
+                <input type="text" id="regUsername" placeholder="Usuario" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="email" id="regEmail" placeholder="Email" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="regPassword" placeholder="Contraseña" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="regConfirmPassword" placeholder="Confirmar Contraseña" required>
+            </div>
+            
+            <button type="submit">Registrarse</button>
+            
+            <p class="switch-text">
+                ¿Ya tienes cuenta? 
+                <a href="#" id="showLogin" class="switch-link">Inicia sesión aquí</a>
+            </p>
+        </form>
+
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
